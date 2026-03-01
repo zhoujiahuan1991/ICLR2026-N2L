@@ -1,0 +1,12 @@
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/aircraft_0_10.json 
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/aircraft_50_10.json 
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/cars_0_10.json 
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/cars_50_10.json 
+CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/cifar_0_10.json
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/cifar_50_10.json
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/cub_0_20.json 
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/cub_100_20.json
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/objectnet_0_20.json
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/objectnet_100_20.json 
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/ucf_0_10.json
+# CUDA_VISIBLE_DEVICES=0 python main.py --config ./exps/N2L/ucf_50_10.json

@@ -1,0 +1,20 @@
+{
+    "prefix": "-",
+    "dataset": "cub",
+    "shuffle": true,
+    "init_cls": 20,
+    "increment": 20,
+    "model_name": "naming2learn",
+    "convnet_type": "clip",
+    "device": [ "0"],
+    "frozen_layers": "visual",
+    "batch_size": 64,
+    "epochs": 3,
+    "regularization": 0.1,
+    "fusion_weight":0.8 ,
+    "pca": 10 ,
+    "gau_min": 0.25,
+    "gau_std": 0.5,
+    "expand": 5000
+
+}
